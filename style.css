@@ -89,27 +89,27 @@ footer nav ul li {
 
 footer nav ul li a {
 
-    display: inline-block;           /* 让 a 可以设置内边距 */
-    padding: 15px 30px 15px 30px;        /* 边框和字体之间空白，上右下左*/
+    display: inline-block;           
+    padding: 15px 30px 15px 30px;       
     margin: 10px 10px 10px 0px;    
-    color: white;                     /* 文字颜色 */
-    background-color: rgba(255,255,255,0); /* 背景颜色 */
-    border: 1px solid white;          /* 白色边框粗细 */
-    border-radius: 7px;               /* 圆角按钮 */
+    color: white;                     
+    background-color: rgba(255,255,255,0);
+    border: 1px solid white;         
+    border-radius: 7px;              
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;                 /* 文字大小 */
-    transition: all 0.3s ease;        /* 鼠标悬停动画 */
+    font-size: 15px;                
+    transition: all 0.3s ease;        
 }
 
 
 
 
-/* 悬停效果 */
+
 footer nav ul li a:hover {
-    background-color: rgba(255, 255, 255, 0.376); /* 半透明背景 */
-    border-color: white;                    /* 可以换成金色边框，呼应银河 */
+    background-color: rgba(255, 255, 255, 0.376); 
+    border-color: white;                   
     cursor: pointer;
-    transform: translateY(-1px); /* 👈 向上移动 */
+    transform: translateY(-1px); 
 }
 
 
