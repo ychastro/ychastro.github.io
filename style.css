@@ -27,21 +27,32 @@ body {
     max-width: 30%;
     height: auto;
     float: left;
-    margin: 0 5% 3% 0;
+    margin: 0 0% 0 0;
     border-radius: 50%;
+    flex-shrink: 0;
 }
 
 
+
 .bodytext {
-    width: 95%;
     text-align: left;
-    margin: 0 auto 0 auto;
+    margin: 0% 5% 10% 3%;
     color: black;
 }
 
 
 
-@media (max-width: 990px) {
+.about-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3%;
+}
+
+
+
+
+@media (max-width: 900px) {
     .about-photo {
         float: none;
         display: block;
@@ -50,14 +61,11 @@ body {
         margin: 0 auto 5% auto;
     }
 
-    .bodytext {
-        width: 90%;
+
+    .about-container {
+        flex-direction: column;
+        align-items: center;
     }
-}
-
-
-section {
-    margin-bottom: 5%;
 }
 
 
@@ -66,6 +74,7 @@ section {
     font-size: 2.5rem;
     font-family: Palatino, "Times New Roman";
     color: black;
+    margin: 3% 0 0 0;
 }
 
 
